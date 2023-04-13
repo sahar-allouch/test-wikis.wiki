@@ -6,6 +6,7 @@ Use `download-HBN.py` to download the HBN dataset from the AWS S3 bucket. Phenot
 Use `convert-to-BIDS-HBN.py` to convert the dataset to BIDS structure.
 
 ## Python packages to download
+RUN THE FOLLOWING COMMANDS IN THE CMD
 
 ### BOTO3
 conda install boto3
@@ -13,6 +14,7 @@ conda install boto3
 ### MNE-PYTHON
 conda install --channel=conda-forge --name=base mamba
 mamba create --override-channels --channel=conda-forge --name=mne mne
+
 (usually mne python recommend to create an env specific for mne when downloading it)
 
 conda activate mne
