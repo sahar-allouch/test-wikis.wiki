@@ -13,11 +13,12 @@ conda install boto3
 
 ### MNE-PYTHON
 conda install --channel=conda-forge --name=base mamba
+
 mamba create --override-channels --channel=conda-forge --name=mne mne
 
 (usually mne python recommend to create an env specific for mne when downloading it)
 
-conda activate mne
+conda activate mne. 
 conda install --channel conda-forge --no-deps mne-bids
 
 
