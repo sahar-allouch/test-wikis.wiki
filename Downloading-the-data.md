@@ -25,5 +25,11 @@ conda install --channel conda-forge --no-deps mne-bids
 conda install -c\
 conda-forge pybv
 
+
 ### BOTOCORE
 conda install botocore
+
+
+# MIPDB
+Same as HBN (download from amazon S3 bucket)\
+Same python packages are required
