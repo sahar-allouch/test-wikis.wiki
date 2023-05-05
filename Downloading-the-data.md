@@ -12,8 +12,6 @@ Use `convert-to-BIDS-HBN.py` to convert the dataset to BIDS structure.
 ## Python packages to download
 RUN THE FOLLOWING COMMANDS IN THE CMD
 
-### BOTO3
-conda install boto3
 
 ### MNE-PYTHON
 conda install --channel=conda-forge --name=base mamba\
@@ -24,6 +22,8 @@ mamba create --override-channels --channel=conda-forge --name=mne mne
 conda activate mne\
 conda install --channel conda-forge --no-deps mne-bids
 
+### BOTO3
+conda install boto3
 
 ### PYBV (required for conversion into BrainVision format in write_raw_bids) 
 conda install -c\
