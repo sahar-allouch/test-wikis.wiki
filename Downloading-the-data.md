@@ -26,8 +26,7 @@ conda install --channel conda-forge --no-deps mne-bids
 conda install boto3
 
 ### PYBV (required for conversion into BrainVision format in write_raw_bids) 
-conda install -c\
-conda-forge pybv
+conda install -c conda-forge pybv
 
 
 ### BOTOCORE
